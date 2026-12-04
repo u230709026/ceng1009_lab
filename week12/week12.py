@@ -66,3 +66,54 @@
 #     return result
 # list = [1,2,45,67,3,11,90,46]
 # print(filter_range(list))
+
+# sınav soruları
+#soru1
+# def interleaveString(string1,string2):
+#     result= ""
+#     for i in range(len(string1)):
+#         result += string1[i] +string2[i]
+#     return result
+# print(interleaveString("cat","dog"))
+
+#soru2
+# def factorial(n):
+#     result=1
+#     for i in range(1,n+1):
+#         result *= i
+#     return result
+# def isStrong(n):
+#     total = 0
+#     for digit in str(n):# for ile gezebilmek için stringe dönüştürdük sonra tekrar int e çevirdik
+#         total += factorial(int(digit))
+#     return total == n
+# print(isStrong(145))
+
+#soru 3
+# passed= 0
+# failed=0
+# total =0
+# count =0
+# score = int (input("Enter score:"))
+# while score!= -1:
+#      if score >= 60:
+#          passed += 1
+#      else:
+#         failed +=1
+#      total += score
+#      count += 1
+#      score =int(input("enter score:"))
+# print("passed:",passed)
+# print("passed:", passed)
+# if count == 0:
+#      print("no score entered")
+# else:
+#      print("average:" ,total/count)
+
+
+
+
+
+
+
+
